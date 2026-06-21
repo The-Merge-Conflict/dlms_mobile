@@ -1,0 +1,81 @@
+{
+  "app_name": "DLMS",
+  "app_subtitle": "Digital Library Management System",
+  "common": {
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "close": "Close",
+    "loading": "Loading...",
+    "no_data": "Nothing here yet",
+    "search": "Search",
+    "logout": "Log out",
+    "yes": "Yes",
+    "no": "No",
+    "ok": "OK",
+    "error": "Something went wrong"
+  },
+  "auth": {
+    "login": "Log in",
+    "login_title": "Welcome back",
+    "login_subtitle": "Sign in to browse the digital library",
+    "email": "Email",
+    "password": "Password",
+    "email_hint": "you@example.com",
+    "password_hint": "Your password",
+    "email_required": "Email is required",
+    "email_invalid": "Enter a valid email",
+    "password_required": "Password is required",
+    "password_short": "Password must be at least 6 characters",
+    "invalid_credentials": "Invalid email or password",
+    "logout_confirm": "Are you sure you want to log out?"
+  },
+  "nav": {
+    "items": "Items",
+    "item_sets": "Collections",
+    "media": "Media",
+    "search": "Search"
+  },
+  "items": {
+    "title": "Library Items",
+    "detail": "Item Details",
+    "metadata": "Metadata",
+    "media": "Attached Media",
+    "item_sets": "Collections",
+    "empty": "No items found",
+    "untitled": "Untitled item"
+  },
+  "item_sets": {
+    "title": "Collections",
+    "detail": "Collection Details",
+    "members": "Items in this collection",
+    "empty": "No collections found",
+    "untitled": "Untitled collection"
+  },
+  "media": {
+    "title": "Media",
+    "gallery": "Media Gallery",
+    "upload": "Upload media",
+    "pick_image": "Pick image",
+    "pick_file": "Pick file",
+    "uploading": "Uploading...",
+    "upload_success": "Upload complete",
+    "upload_failed": "Upload failed",
+    "empty": "No media found",
+    "no_selection": "No file selected"
+  },
+  "search": {
+    "title": "Search",
+    "hint": "Search items by title or metadata",
+    "empty": "No results",
+    "start": "Start typing to search the library"
+  },
+  "settings": {
+    "language": "Language",
+    "theme": "Theme",
+    "english": "English",
+    "arabic": "العربية"
+  }
+}
